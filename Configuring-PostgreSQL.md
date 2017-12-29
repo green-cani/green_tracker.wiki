@@ -10,3 +10,15 @@
 ### Migration
 [http://vincit.github.io/objection.js/#introduction for examples, http://knexjs.org/#Migrations]
 
+### Tables
+`greentrackerdb=> create table users(
+greentrackerdb(> user_id integer primary key,
+greentrackerdb(> username varchar(50));
+CREATE TABLE
+greentrackerdb=> create table habits(
+greentrackerdb(> user_id integer,
+greentrackerdb(> foreign key (user_id) references users (user_id),
+greentrackerdb(> time timestamp without time zone, 
+greentrackerdb(> choice varchar(10)
+greentrackerdb(> );
+CREATE TABLE`
