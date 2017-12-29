@@ -1,7 +1,8 @@
 [This is a resume of https://devcenter.heroku.com/articles/heroku-local]
 
 ### Basic commands
-To run the app, once configuration has been done, it is sufficient to type `heroku local web`, which runs the `web` process (as is by now defined in `Procfile`, it is equivalent to run `node index.js`).
+To run the app, once configuration has been done, it is sufficient to type `heroku local web`, which runs the `web` process (as is by now defined in `Procfile`, it is equivalent to run `node index.js`). 
+Issues with older versions of Node.js have been noticed; if you want to use a version of Node.js different from the one listed by `which node`, you can run `path-to-alter-node index.js`
 
 ### Basic configuration
 Please pay attention to this: the `.env` file **shouldn't be committed** to remote repositories, be sure to have it ignored in `.gitignore`!
