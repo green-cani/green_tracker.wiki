@@ -5,7 +5,7 @@
 * if needed, create a database: `sudo -u username createdb dbname`
 * run psql: `sudo -u username psql -d dbname`. Note that, if the `-d` flag is omitted, psql will look for a db named as the user
 * once in psql, run: `grant ALL privileges on database dbname to username;`
-* once in psql, run: `alter user username with encrypted password 'passw'`
+* once in psql, run: `alter user username with encrypted password 'passw'l`
 
 ## Migration
 [Knex.js](http://knexjs.org/#Migrations) is the tool chosen for migration.
