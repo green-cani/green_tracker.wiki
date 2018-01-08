@@ -6,7 +6,6 @@ Heroku offers an automatic way of deploying apps from Github. This allows to eas
 * push code on Github to be automatically deployed on Heroku: `git push origin deploy-heroku`
 
 ## Configuration
-### master branch
 * create repository on Github: https://github.com/green-cani/green_tracker
 * locally, in the app repository run `git remote -v` to see current remotes.
  
@@ -17,6 +16,4 @@ Now rename Heroku remote (here "origin"): `git remote rename origin heroku-origi
 ![images/screenshot_remotes_post.png](images/screenshot_remotes_post.png)
 
 * add Github remote: `git remote add origin https://github.com/green-cani/green_tracker`
-* pull `git pull origin master`
-### deploy branch
-* create locally a new branch copied from remote: `git fetch origin`, `git checkout deploy-heroku`
+* pull `git pull origin`: this pulls all the branches
