@@ -12,19 +12,11 @@
 
 ### Tables
 `create table users(
-
   user_id integer primary key,
-
   username varchar(50));
-
 create table habits(
-
   user_id integer,
-
   foreign key (user_id) references users (user_id),
-
   time timestamp without time zone, 
-
   choice varchar(10)
-
 );`
