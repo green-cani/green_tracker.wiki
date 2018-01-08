@@ -16,4 +16,4 @@ Now rename Heroku remote (here "origin"): `git remote rename origin heroku-origi
 ![images/screenshot_remotes_post.png](images/screenshot_remotes_post.png)
 
 * add Github remote: `git remote add origin https://github.com/green-cani/green_tracker`
-* pull `git pull origin`: this pulls all the branches
+* pull `git pull origin`: this pulls all the branches; run `git checkout deploy-heroku` to check.
