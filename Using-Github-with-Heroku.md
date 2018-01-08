@@ -19,8 +19,4 @@ Now rename Heroku remote (here "origin"): `git remote rename origin heroku-origi
 * add Github remote: `git remote add origin https://github.com/green-cani/green_tracker`
 * pull `git pull origin master`
 ### deploy branch
-* create locally a new branch: `git checkout -b deploy-heroku`, `git add -A`, `git commit -m "create deploy-heroku"`
-* push: `git push origin deploy-heroku`
-
-
-
+* create locally a new branch copied from remote: `git fetch` (to be sure), `git checkout deploy-heroku`
