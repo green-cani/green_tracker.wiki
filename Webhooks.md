@@ -5,9 +5,9 @@ https://www.sitepoint.com/creating-a-http-server-in-node-js/
 
 ## First step: create Telegram webhook
 An API request has the form
-'''
+```
 https://api.telegram.org/botBOTCREDENTIALS/methodToCall?parameter1=value1&parameter2=value2&...
-'''
+```
 
 ## Second step: certify the server
 
