@@ -10,4 +10,12 @@ https://api.telegram.org/bot_id:bot_token/setWebhook?url=https://your_domain.com
 ```
 The most straightforward way to use a webhook is to trigger some responses to events in the script. For instance, one can set an `if` conditional to match the text of the forwarded message as in [this tutorial](https://fullmeter.com/blog/?p=17).
 
-In the current project 
+In the current project, this handling is done with [bot-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) and in particular with 
+```
+bot.onText(/\/echo (.+)/, (msg, match) => { ... }
+```
+for text and 
+```
+bot.on('message', (msg) => { ... }
+``` 
+for general purpose.
