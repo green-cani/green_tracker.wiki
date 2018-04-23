@@ -19,3 +19,6 @@ for text and
 bot.on('message', (msg) => { ... }
 ``` 
 for general purpose.
+
+### Keeping the Heroku app "awaken"
+Weebhooks can be useful to keep the dyno up: if the parameter `url` is set equal to the heroku app site, the web-hook forwarding will wake the app up; then the message will be processed by the bot.
